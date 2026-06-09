@@ -29,3 +29,7 @@ bun test:unit
 I used AI to double check my edge cases and build my test cases, I also asked it to look at my first pass code for any computation improvements. One interesting thing it suggested that i used was tracking my total amount as a static value. As I initally was calculating it every time on the fly and since its a just a number tracking it has a low memory cost and made getting the total number on an extreme size less compute intensive. 
 
 It was a personal choice to use Vue as its the thing I'm the most comfortable when creating UIs quickly
+
+
+### Performance Considerations 
+I understand that unshift isn't the best operation to use in Javascript its pretty slow under the hood there are different data structures that could be used to allow for faster performance such as a double ended queue. I just think for this simple take home that might be overengineering. there is also an option to store it internally in the reverse order and allow for use of push the flip in display again felt a little to overengineered for this purpose.
